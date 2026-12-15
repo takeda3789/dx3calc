@@ -1,0 +1,17 @@
+{
+  "name": "DX3 ダイス確率計算機",
+  "short_name": "DX3計算",
+  "description": "ダブルクロス The 3rd Edition の判定・命中・ダメージ・妖精の手・支配の領域の確率計算",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0f0d0f",
+  "theme_color": "#0b090b",
+  "lang": "ja",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
